@@ -1,0 +1,22 @@
+[
+  {"message":"aaj 6 glass paani piya","expected":[{"type":"WATER","value":6,"unit":"glasses"}]},
+  {"message":"raat ko 7 ghante soyi","expected":[{"type":"SLEEP","value":7,"unit":"hours"}]},
+  {"message":"4-5 glass paani piya","expected":[{"type":"WATER","value":5,"unit":"glasses"}]},
+  {"message":"thoda sar dard aur ulti jaisa lag raha","expected":[{"type":"SYMPTOM","value":"headache"},{"type":"SYMPTOM","value":"nausea"}]},
+  {"message":"aaj mood accha hai","expected":[{"type":"MOOD","value":"good"}]},
+  {"message":"kal raat 20 ghante soyi","expected":[],"should_reject":true},
+  {"message":"hello didi","expected":[]},
+  {"message":"I drank 3 glasses of water","expected":[{"type":"WATER","value":3,"unit":"glasses"}]},
+  {"message":"slept for 6 hours last night","expected":[{"type":"SLEEP","value":6,"unit":"hours"}]},
+  {"message":"पानी के 8 गिलास पिए","expected":[{"type":"WATER","value":8,"unit":"glasses"}]},
+  {"message":"मेरा मूड अच्छा है","expected":[{"type":"MOOD","value":"good"}]},
+  {"message":"sar dard nahi hai","expected":[]},
+  {"message":"I feel nauseous","expected":[{"type":"SYMPTOM","value":"nausea"}]},
+  {"message":"aaj 21 glass paani piya","expected":[],"should_reject":true},
+  {"message":"I feel tired and low","expected":[{"type":"SYMPTOM","value":"fatigue"},{"type":"MOOD","value":"low"}]},
+  {"message":"kal mujhe chakkar aaye","expected":[{"type":"SYMPTOM","value":"dizziness"}]},
+  {"message":"आज 5 घंटे सोई","expected":[{"type":"SLEEP","value":5,"unit":"hours"}]},
+  {"message":"Had 2 glasses in the morning and 4 later","expected":[{"type":"WATER","value":2,"unit":"glasses"},{"type":"WATER","value":4,"unit":"glasses"}]},
+  {"message":"I feel happy and energetic","expected":[{"type":"MOOD","value":"good"}]},
+  {"message":"aaj 2 glass paani aur 8 ghante ki neend","expected":[{"type":"WATER","value":2,"unit":"glasses"},{"type":"SLEEP","value":8,"unit":"hours"}]}
+]
